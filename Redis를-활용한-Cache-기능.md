@@ -32,10 +32,10 @@
 
 ![캐시전32ms](https://user-images.githubusercontent.com/116135174/232497569-6858bd78-1eb3-44b2-8872-44476b0b3e7f.png)
 
-실행시간 : 16ms
+실행시간 : 32ms
 
 ### Cache 적용 후 조회 방식
 
 ![캐시후16ms](https://user-images.githubusercontent.com/116135174/232497588-321e5dd5-a03b-42ac-8a01-6fc7cfc3efe7.png)
 
-실행시간 : 32ms
+실행시간 : 16ms
